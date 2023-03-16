@@ -104,17 +104,17 @@ Meta types
 """
 
 type Category {
-  id: String
+  id: ID!
   name: Phrase
 }
 
 type Tag {
-  id: String
+  id: ID!
   name: Phrase
 }
 
 type Publisher {
-  id: String
+  id: ID!
   name: Phrase
   color: String
 }
@@ -148,7 +148,7 @@ Main types
 """
 
 type PublishDate { # could be renamed into `Publication`
-  date: String! # (required) ISO format? yyyy-MM-dd
+  date: String! # (required) RFC 3339
   price: Number! # (required)
   volume: Number # (optional) per "one-shot"
   edition: String # (optional)
@@ -156,7 +156,7 @@ type PublishDate { # could be renamed into `Publication`
 }
 
 type Title {
-  id: String!
+  id: ID!
   name: Phrase!
   description: String # could be change in the future
   category: Category
