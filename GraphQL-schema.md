@@ -1,5 +1,7 @@
 This could be update in the future.
 
+## Current schema
+
 ```gql
 """
 Naming type, for name in Publisher, Category, Title, etc.
@@ -82,8 +84,6 @@ type Title {
   publishDate: PublishDate
 }
 ```
-
-***
 
 ## Proposed schema
 
